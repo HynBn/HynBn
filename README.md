@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi there 👋, I am Hyun Bin Jeoung
 
+Currently a student at HTW Berlin (University of Applied Sciences, Berlin) as an **International Media and Computing** (Internationale Medieninformatik) student.
 <!--
 **HynBn/HynBn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
