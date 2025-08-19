@@ -1,6 +1,8 @@
 ## Hi there 👋, I am Hyun Bin Jeoung
 
-Currently a student at HTW Berlin (University of Applied Sciences, Berlin) as an **International Media and Computing** (Internationale Medieninformatik) student.
+![380544468-b048f577-00d8-411b-ac76-001024890546](https://github.com/user-attachments/assets/24699fa0-cbdd-4278-9ff4-00232f809ccc)
+Currently a student at HTW Berlin (University of Applied Sciences, Berlin) as an **International Media and Computing** (Internationale Medieninformatik) undergraduate.
+
 <!--
 **HynBn/HynBn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
