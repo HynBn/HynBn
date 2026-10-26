@@ -8,6 +8,6 @@ I am a Web and Game Developer passionate in creating projects!
 ---
 
 ![380544468-b048f577-00d8-411b-ac76-001024890546](https://github.com/user-attachments/assets/24699fa0-cbdd-4278-9ff4-00232f809ccc)
-I am currently a student at the HTW Berlin (University of Applied Sciences, Berlin) as an undergraduate in **International Media and Computing** [(Internationale Studiengang Medieninformatik - Bachelor)](https://imi-bachelor.htw-berlin.de/).
+I am Bachelor Graduate from HTW Berlin (University of Applied Sciences, Berlin) in **International Media and Computing** [(Internationale Studiengang Medieninformatik - Bachelor)](https://imi-bachelor.htw-berlin.de/).
 
 ---
