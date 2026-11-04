@@ -1,6 +1,6 @@
 ## Hi there 👋, I am Hyun Bin Jeoung 현빈
 
-I am a Web and Game Developer passionate in creating projects!
+I am a Junior Developer in web, game and software, and passionate in creating projects!
 - I co-created **MakeSign** with other student members. It is a web-application to help with advertisment and management for the the IDiA Makerspace - My practical project for my study course at HTW Berlin
 - I co-created **WaveMaker**, a game made for the GMTK Game Jam 2023 with 'Reversed Roles' as the main theme
 - I co-created **Cosmic Countdown** with other student members. It is a small 2D tag game made for a university assignment
